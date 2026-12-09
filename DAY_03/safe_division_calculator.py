@@ -1,8 +1,8 @@
 def safe():
     while 1:
         try:
-            n1=int(input("Enyer first number:"))
-            m2=int(input("Enter second number:"))
+            n1=int(input("Enter first number:"))
+            n2=int(input("Enter second number:"))
         except ValueError:
             print("Invalid input. Please enter an integer.")
             continue
