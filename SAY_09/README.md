@@ -40,6 +40,14 @@ Understand the basics of functions in C, including function declaration, definit
 
 **Result:** Successfully completed using a `for` loop to call the function three times.
 
+### 2. Add Two Numbers Using a Function
+
+**Task:** Create an `add()` function that accepts two integers from the user, calculates their sum and displays the result.
+
+**Concepts:** Basic `void` functions, local variables and arithmetic operations.
+
+**Result:** Successfully completed by accepting input and calculating the sum inside the function.
+
 
 ## Daily Performance
 
