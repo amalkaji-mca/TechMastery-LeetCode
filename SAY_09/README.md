@@ -48,6 +48,13 @@ Understand the basics of functions in C, including function declaration, definit
 
 **Result:** Successfully completed by accepting input and calculating the sum inside the function.
 
+### 3. Even or Odd Using a Function
+
+**Task:** Create a `check()` function that accepts an integer, determines whether it is even or odd and displays the result.
+
+**Concepts:** Functions, `if-else`, input/output and modulo operator.
+
+**Result:** Successfully completed.
 
 ## Daily Performance
 
