@@ -32,6 +32,15 @@ Understand the basics of functions in C, including function declaration, definit
 
 ## Problem Details
 
+### 1. Greeting Function
+
+**Task:** Create a function named `greet()` that displays a welcome message. Call the function three times from `main()`.
+
+**Concepts:** Function declaration, definition and calling.
+
+**Result:** Successfully completed using a `for` loop to call the function three times.
+
+
 ## Daily Performance
 
 | Question | Score |
