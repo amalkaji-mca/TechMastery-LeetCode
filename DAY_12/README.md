@@ -18,3 +18,11 @@ Learn how to create dictionaries, store information using key-value pairs, searc
 - Accessed and displayed values using their keys.
 - Used `try-except` for input validation.
 
+### 2. Search for a Student
+- Created a dictionary to store three students and their marks.
+- Accepted student information through user input.
+- Used student names as dictionary keys and marks as values.
+- Used the `in` operator to search for a student.
+- Displayed the mark if the student was found.
+- Displayed `"Student not found"` otherwise.
+
