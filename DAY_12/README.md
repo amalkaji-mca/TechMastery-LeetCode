@@ -26,3 +26,22 @@ Learn how to create dictionaries, store information using key-value pairs, searc
 - Displayed the mark if the student was found.
 - Displayed `"Student not found"` otherwise.
 
+### 3. Student Marks Analyzer
+- Accepted multiple student records.
+- Stored names and marks in a dictionary.
+- Calculated total marks using a loop.
+- Calculated average marks.
+- Identified the student with the highest mark.
+- Displayed the topper and highest mark.
+- Avoided using built-in `sum()` and `max()` functions.
+
+## 📚 Concepts Learned
+
+- Creating dictionaries using `{}`.
+- Key-value pairs.
+- Adding dictionary elements.
+- Accessing dictionary values.
+- Dictionary membership using `in`.
+- Dictionary traversal using `for` loops.
+- Dictionary keys and values.
+- Case-insensitive string comparison using `lower
