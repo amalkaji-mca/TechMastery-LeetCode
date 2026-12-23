@@ -18,6 +18,12 @@ Learn how to create sets, remove duplicate elements automatically, and perform m
 - Automatically removed duplicate elements.
 - Displayed the unique numbers.
 
+### 2. Find Common Elements
+- Accepted elements for two separate lists.
+- Converted both lists into sets.
+- Used the intersection operator `&`.
+- Identified and displayed elements common to both sets.
+
 ## 📚 Concepts Learned
 
 - Creating sets using `{}`.
@@ -25,6 +31,7 @@ Learn how to create sets, remove duplicate elements automatically, and perform m
 - Removing duplicate elements.
 - Adding and removing set elements.
 - Set union (`|`).
+- Set intersection (`&`).
 - Using functions with sets.
 - Input validation using `try-except`.
 
@@ -58,11 +65,13 @@ Difference: {10, 20}
 | Problem | Score |
 |---|---:|
 | Remove Duplicate Numbers | 10/10 |
+| Find Common Elements | 10/10 |
 | **Total** | **30/30** |
 
 ## ✅ Status
 
 - [x] Question 1 completed
+- [x] Question 2 completed
 - [x] Day 13 completed
 
 **Final Score: 30/30**
