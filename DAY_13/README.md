@@ -24,6 +24,12 @@ Learn how to create sets, remove duplicate elements automatically, and perform m
 - Used the intersection operator `&`.
 - Identified and displayed elements common to both sets.
 
+### 3. Set Difference
+- Accepted elements for two separate lists.
+- Converted both lists into sets.
+- Used the difference operator `-`.
+- Found elements present in the first set but absent from the second set.
+
 ## 📚 Concepts Learned
 
 - Creating sets using `{}`.
@@ -32,6 +38,8 @@ Learn how to create sets, remove duplicate elements automatically, and perform m
 - Adding and removing set elements.
 - Set union (`|`).
 - Set intersection (`&`).
+- Set difference (`-`).
+- Understanding directional set difference.
 - Using functions with sets.
 - Input validation using `try-except`.
 
@@ -66,12 +74,14 @@ Difference: {10, 20}
 |---|---:|
 | Remove Duplicate Numbers | 10/10 |
 | Find Common Elements | 10/10 |
+| Set Difference | 10/10 |
 | **Total** | **30/30** |
 
 ## ✅ Status
 
 - [x] Question 1 completed
 - [x] Question 2 completed
+- [x] Question 3 completed
 - [x] Day 13 completed
 
 **Final Score: 30/30**
