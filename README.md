@@ -45,12 +45,13 @@ It combines consistent practice with deliberate learning: understanding constrai
 
 ```text
 TechMastery-LeetCode/
-├── README.md              # Project documentation
-├── LICENSE                # MIT License
-└── solutions/             # Coding solutions (organized by topic or language)
+├── DAY_01/ … DAY_18/      # Daily problem sets, notes, and solutions
+├── PROGRESS.md            # Score and milestone tracker
+├── README.md              # Project overview and current progress
+└── LICENSE                # MIT License
 ```
 
-> The directory structure may evolve as the journey grows.
+Each `DAY_XX/` folder contains that day's README and programming exercises, primarily in Python and C.
 
 ---
 
@@ -111,13 +112,15 @@ Create a branch, add your improvement, and open a pull request.
 
 ## 📈 Progress
 
-Progress is measured not only by the number of problems solved, but by:
+The repository contains daily work through **Day 18**. The latest recorded results are:
 
-- Improvement in analytical reasoning
-- Faster recognition of patterns
-- Better trade-off decisions
-- Cleaner, more maintainable code
-- Ability to explain and defend a solution
+| Day | Result | Status |
+|---|---:|---|
+| [Day 16](DAY_16/README.md) | 30/30 | Completed |
+| [Day 17](DAY_17/README.md) | 26/30 | Results recorded |
+| [Day 18](DAY_18/README.md) | 30/30 | Completed |
+
+**Progress tracker note:** [`PROGRESS.md`](PROGRESS.md) currently summarizes only Days 1–15 (449/450). Its totals and next milestone have not yet been reconciled with Days 16–18, so use the daily folders for those later results until the tracker is updated.
 
 ---
 
