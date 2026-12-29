@@ -38,5 +38,8 @@ if __name__=="__main__":
             except ValueError:
                 print("Number must be integer:")
         lst.append(num)
-    lst.sort()
+    for i in range(n):
+        for j in range(0,n-1-i):
+            if lst[j]>lst[j+1]:
+                lst[j],lst[j+1]=lst[j+1],lst[j]
     binary_search(lst)
