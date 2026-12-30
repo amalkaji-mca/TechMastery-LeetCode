@@ -1,7 +1,7 @@
 def linear_search(lst):
     n=len(lst)
     count=0
-    
+    g
 if __name__=="__main__":
     lst=[]
     while 1:
