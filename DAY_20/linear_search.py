@@ -1,7 +1,14 @@
 def linear_search(lst):
     n=len(lst)
     count=0
-    g
+    while 1:
+        try:
+            target=int(input("Enter a number to search:"))
+            break
+        except ValueError:
+            print("Number must be integer")
+            continue
+    
 if __name__=="__main__":
     lst=[]
     while 1:
