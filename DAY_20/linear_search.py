@@ -8,7 +8,14 @@ def linear_search(lst):
         except ValueError:
             print("Number must be integer")
             continue
-    
+    for i in range(n):
+        if lst[i]==target:
+            count+=1
+            print("Number at index",i)
+    if count==0:
+        print("Number not found")
+    else:
+        print(f"The number is {count} occured")
 if __name__=="__main__":
     lst=[]
     while 1:
