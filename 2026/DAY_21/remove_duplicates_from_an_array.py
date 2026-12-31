@@ -1,20 +1,22 @@
 def find():
     n=len(lst)
-    large=lst[0]
+    small=lst[0]
     index=0
-    c=0
+    io=0
     for i in range(n):
-        if lst[i]>large:
-            large=lst[i]
+        if lst[i]<small:
+            small=lst[i]
+            io=i
     second=None
     for i in range(n):
-        if lst[i] != large and (second is None or lst[i] > second):
+        if lst[i] != small and (second is None or lst[i] < second):
             second=lst[i]
             index=i
+    print(f"Smallest number: {small} and index: {io}")
     if second is None:
-        print("No distinct second largest element found.")
+        print("No distinct second smallest element found.")
     else:
-        print(f"Second largest: {second} at {index}")
+        print(f"Second smallest: {second} at {index}")
 if __name__=="__main__":
     while 1:
         try:
