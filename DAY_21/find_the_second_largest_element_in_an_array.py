@@ -6,13 +6,15 @@ def find():
     for i in range(n):
         if lst[i]>large:
             large=lst[i]
-    second=lst[0]
+    second=None
     for i in range(n):
-        if lst[i]>second and lst[i]!=large:
-            c+=1
+        if lst[i] != large and (second is None or lst[i] > second):
             second=lst[i]
             index=i
-    print(f"Second largest: {second} at {index}")
+    if second is None:
+        print("No distinct second largest element found.")
+    else:
+        print(f"Second largest: {second} at {index}")
 if __name__=="__main__":
     while 1:
         try:
